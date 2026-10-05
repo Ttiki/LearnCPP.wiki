@@ -15,10 +15,4 @@ The rules that govern how elements of the C++ language are constructed is called
 
 A **variable** is a named piece of memory that we can use to store values. In order to create a variable, we use a statement called a definition statement. When the program is run, each defined variable is instantiated, which means it is assigned a memory address.
 
-Initialization                  Type	        Example	Note
-Default-initialization	        int x;	        In most cases, leaves variable with indeterminate value
-Copy-initialization	        int x = 5;	
-Direct-initialization	        int x ( 5 );	
-Direct-list-initialization	int x { 5 };	Narrowing conversions disallowed
-Copy-list-initialization	int x = { 5 };	Narrowing conversions disallowed
-Value-initialization	        int x {};	Usually performs zero-initialization
+<img width="668" height="229" alt="image" src="https://github.com/user-attachments/assets/10e99ee1-0535-4557-b289-fa862d9a31f6" />
