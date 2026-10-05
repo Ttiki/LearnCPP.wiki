@@ -27,7 +27,7 @@ An **operation** is a process involving zero or more input values, called **oper
 * **Unary** operators take one operand. 
 * **Binary** operators take two operands, often called left and right. 
 * **Ternary** operators take three operands. 
-* * Nullary operators take zero operands.
+* **Nullary** operators take zero operands.
 
 An **expression** is a sequence of literals, variables, operators, and function calls that are evaluated to produce a single output value. The calculation of this output value is called **evaluation**. The value produced is the result of the expression.
 
