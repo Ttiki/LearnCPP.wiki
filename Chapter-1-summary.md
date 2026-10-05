@@ -16,3 +16,19 @@ The rules that govern how elements of the C++ language are constructed is called
 A **variable** is a named piece of memory that we can use to store values. In order to create a variable, we use a statement called a definition statement. When the program is run, each defined variable is instantiated, which means it is assigned a memory address.
 
 <img width="668" height="229" alt="image" src="https://github.com/user-attachments/assets/10e99ee1-0535-4557-b289-fa862d9a31f6" />
+
+# Keywords
+C++ reserves a set of names called **keywords**. These have special meaning within the language and may not be used as variable names.
+
+A **literal constant** is a fixed value inserted directly into the source code. Examples are 5 and “Hello world!”.
+
+An **operation** is a process involving zero or more input values, called **operands**. The specific operation to be performed is denoted by the provided **operator**. The result of an operation produces an output value.
+
+* **Unary** operators take one operand. 
+* **Binary** operators take two operands, often called left and right. 
+* **Ternary** operators take three operands. 
+* * Nullary operators take zero operands.
+
+An **expression** is a sequence of literals, variables, operators, and function calls that are evaluated to produce a single output value. The calculation of this output value is called **evaluation**. The value produced is the result of the expression.
+
+An **expression statement** is an expression that has been turned into a statement by placing a semicolon at the end of the expression.
